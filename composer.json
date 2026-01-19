@@ -1,0 +1,49 @@
+{
+    "name": "vortexpanel/policy-permission-sync",
+    "description": "Sync Laravel Policies to Spatie permissions using dot-style naming.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/console": "^10.0|^11.0|^12.0",
+        "illuminate/filesystem": "^10.0|^11.0|^12.0",
+        "spatie/laravel-permission": "^6.0"
+    },
+    "require-dev": {
+        "ext-pdo_sqlite": "*",
+        "ext-sqlite3": "*",
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0",
+        "nunomaduro/collision": "^7.0|^8.0",
+        "phpstan/phpstan": "^1.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "VortexPanel\\PolicyPermissionSync\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/",
+            "Tests\\Fixtures\\App\\": "tests/Fixtures/app/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "VortexPanel\\PolicyPermissionSync\\PolicyPermissionSyncServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse -c phpstan.neon --memory-limit=256M",
+        "check": [
+            "@analyse",
+            "@test"
+        ]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

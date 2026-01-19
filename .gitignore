@@ -1,0 +1,11 @@
+/vendor
+/.idea
+/.vscode
+/.phpunit.cache
+/build
+composer.lock
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
