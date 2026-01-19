@@ -106,7 +106,7 @@ We monitor:
 - Composer dependency alerts
 
 Subscribe to GitHub releases for security updates:
-https://github.com/vortexpanel/policy-permission-sync/releases
+https://github.com/viryl15/policy-permission-sync/releases
 
 ## Compliance
 
@@ -119,9 +119,9 @@ This package:
 
 ## Support
 
-For security questions (non-vulnerability): security@vortexpanel.com
+For security questions (non-vulnerability): viryl1515@gmail.com
 
-For general support: support@vortexpanel.com
+For general support: viryl1515@gmail.com
 
 ---
 
